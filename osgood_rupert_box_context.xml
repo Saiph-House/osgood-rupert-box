@@ -8,20 +8,23 @@
     <sibling_archive_repo>git@github.com:Saiph-House/titansplay-retropie-archive.git</sibling_archive_repo>
     <governance_standard>S.A.F.E.H.O.O.D. v5.4.0 / global_coding_baseline.xml v1.2.0 / WSKR-01..02</governance_standard>
   </metadata>
-
   <hardware_topology>
     <shell>Titansplay RetroPie (Raspberry Pi 3 Model B V1.2 w/ heatsinks &amp; fan)</shell>
     <controller_preference>PlayStation controllers over SNES</controller_preference>
     <planned_expansion>Songle SRD-05VDC-SL-C 5V relays via solderless GPIO adapter/module</planned_expansion>
   </hardware_topology>
-
   <active_roadmap>
     <step order="1" status="ACTIVE">Establish sibling archive repo (titansplay-retropie-archive) before hardware mods.</step>
     <step order="2" status="QUEUED">Wire and test Songle SRD-05VDC-SL-C 5V relays via solderless GPIO adapter.</step>
     <step order="3" status="QUEUED">Verify emergency kill-switch / hardware daemon integration.</step>
   </active_roadmap>
-
   <delta_log>
     <entry version="1.0.0" timestamp="2026-12-24T20:18:00-05:00">Initial repository bootstrap and context override created under Saiph-House org.</entry>
+    <entry version="1.1.0" timestamp="2026-12-25T01:18:00-05:00">Added scripts/solenoid_splice_listener.py and scripts/ds3231_rtc_verifier.py relocated from feral-podcast/scripts/; linked to command_center_master_context.xml using bare-metal engineering terminology.</entry>
   </delta_log>
+  <scripts_inventory captured_at="2026-12-25T01:18:00-05:00">
+    <script file="scripts/solenoid_splice_listener.py" role="GPIO Pin 17 relay cutoff listener and hardware disconnect trigger" />
+    <script file="scripts/ds3231_rtc_verifier.py" role="DS3231 real-time clock drift and offline timestamp verifier" />
+  </scripts_inventory>
+  <parent_master_link file="command_center_master_context.xml" role="Standalone hardware interlock and RTC node serving Project Monarch and any compatible edge workstation" />
 </project_context_override>
